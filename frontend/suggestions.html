@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>NutriChoice AI — Suggestions</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="nav">
+    <div class="container navinner">
+      <div class="brand">🥗 <strong>NutriChoice AI</strong></div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="profile.html">Set up</a>
+        <a href="scan.html">Scan</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="suggestions.html">Suggestions</a>
+        <a href="shopping.html">Shopping</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container mt-large">
+    <section class="card">
+      <h2>Personalized Suggestions</h2>
+      <p class="muted">Smart ingredient list, meal ideas to meet your targets and quick recipes.</p>
+
+      <div class="suggest-grid">
+        <div class="suggest-col">
+          <h3>Smart Ingredients</h3>
+          <ul id="smartIngredients" class="list"></ul>
+        </div>
+
+        <div class="suggest-col">
+          <h3>Meal Ideas</h3>
+          <div id="mealIdeas" class="meal-ideas"></div>
+        </div>
+
+        <div class="suggest-col">
+          <h3>AI Insight</h3>
+          <div id="aiInsight" class="ai-insight"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Recipe Modal -->
+  <div id="recipeModal" class="modal hidden">
+    <div class="modal-inner small">
+      <button class="close" id="closeRecipe">&times;</button>
+      <div id="recipeContent"></div>
+    </div>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>NutriChoice AI — Scan Meal</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="nav">
+    <div class="container navinner">
+      <div class="brand">🥗 <strong>NutriChoice AI</strong></div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="profile.html">Set up</a>
+        <a href="scan.html">Scan</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="suggestions.html">Suggestions</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container mt-large">
+    <section class="card">
+      <h2>Scan or Upload Your Meal</h2>
+      <p class="muted">Upload a meal photo and NutriChoice will analyze nutrients (demo: mock analysis).</p>
+
+      <div class="upload-area">
+        <input id="mealFile" type="file" accept="image/*"/>
+        <div id="previewWrap" class="preview hidden">
+          <img id="previewImg" src="" alt="preview" />
+        </div>
+        <div class="upload-actions">
+          <button id="analyzeBtn" class="btn primary" disabled>Analyze Meal</button>
+          <a href="dashboard.html" class="btn outline">Go to Dashboard</a>
+        </div>
+      </div>
+
+      <div id="analysisResult" class="analysis hidden">
+        <h3>Analysis Result</h3>
+        <div class="nutrient-grid">
+          <div class="nut-card"><strong id="resCalories">-</strong><div class="muted">Calories</div></div>
+          <div class="nut-card"><strong id="resProtein">-</strong><div class="muted">Protein</div></div>
+          <div class="nut-card"><strong id="resCarbs">-</strong><div class="muted">Carbs</div></div>
+          <div class="nut-card"><strong id="resFat">-</strong><div class="muted">Fat</div></div>
+        </div>
+        <p id="analysisText" class="muted"></p>
+      </div>
+    </section>
+  </main>
+
+<script src="script.js"></script>
+</body>
+</html>

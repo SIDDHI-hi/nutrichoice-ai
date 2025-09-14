@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>NutriChoice AI — Profile Setup</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header class="nav">
+    <div class="container navinner">
+      <div class="brand">🥗 <strong>NutriChoice AI</strong></div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="profile.html">Set up</a>
+        <a href="scan.html">Scan</a>
+        <a href="dashboard.html">Dashboard</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card mt-large">
+      <h2>Set up your NutriChoice profile</h2>
+      <p class="muted">Three quick steps — personal details, user type and activity level.</p>
+
+      <div id="stepper" class="stepper">
+        <div class="step-label active">1</div>
+        <div class="step-label">2</div>
+        <div class="step-label">3</div>
+      </div>
+
+      <form id="profileForm" class="form">
+        <!-- Step 1 -->
+        <div class="form-step" data-step="1">
+          <label>Full name</label>
+          <input id="name" type="text" placeholder="Your name" required/>
+          <label>Age</label>
+          <input id="age" type="number" min="5" placeholder="Age" required/>
+          <label>Weight (kg)</label>
+          <input id="weight" type="number" min="20" placeholder="Weight"/>
+          <label>Height (cm)</label>
+          <input id="height" type="number" min="80" placeholder="Height"/>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="form-step hidden" data-step="2">
+          <label>User type</label>
+          <select id="usertype">
+            <option value="">Select user type</option>
+            <option value="general">General</option>
+            <option value="vegan">Vegan</option>
+            <option value="vegetarian">Vegetarian</option>
+            <option value="gym">Gym-focused</option>
+            <option value="keto">Keto</option>
+          </select>
+          <label>Diet restrictions (optional)</label>
+          <input id="restrictions" type="text" placeholder="e.g. no nuts, lactose intolerant"/>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="form-step hidden" data-step="3">
+          <label>Activity level</label>
+          <select id="activity">
+            <option value="">Select activity</option>
+            <option value="sedentary">Sedentary</option>
+            <option value="moderate">Moderately active</option>
+            <option value="active">Active</option>
+            <option value="intense">Very active</option>
+          </select>
+          <label>Fitness goal</label>
+          <select id="goal">
+            <option value="maintain">Maintain weight</option>
+            <option value="lose">Lose weight</option>
+            <option value="gain">Gain muscle</option>
+          </select>
+        </div>
+
+        <div class="form-actions">
+          <button type="button" id="prevBtn" class="btn outline hidden">Previous</button>
+          <button type="button" id="nextBtn" class="btn primary">Next</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+<script src="script.js"></script>
+</body>
+</html>
